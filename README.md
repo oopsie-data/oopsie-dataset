@@ -121,7 +121,7 @@ If you find good training recipes, please open a PR to commit your configs! As O
 
 The code is released under the [MIT license](LICENSE).
 
-The data is released under CC BY-4.0.
+The data is released under [CC bY 4.0](https://creativecommons.org/licenses/by/4.0/). When using the data, please acknowledge the contributors listed below and provide a link to [https://oopsie-data.com]. Also, consider contributing your own data!
 
 ## Citation
 
